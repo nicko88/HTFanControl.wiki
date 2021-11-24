@@ -1,15 +1,3 @@
-# Contents
-
-[Introduction [2](#introduction)](#introduction)
-
-[Project Overview [2](#project-overview)](#project-overview)
-
-[Dirac Live® Bass Control Information [3](#_Toc88287421)](#_Toc88287421)
-
-[Overview [3](#overview-1)](#overview-1)
-
-#  
-
 # Introduction
 
 AVS Forum members SOWK and SirMaster have created an incredible, immersive aspect to the home theater experience by adding wind with fans. I have experienced this first-hand at SOWK's theater, and it is incredible, immersive, and unique.
